@@ -8,7 +8,7 @@
 // string; the program just writes it out.
 
 import { mkdirSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { join } from "node:path";
 
 const ENTRY =
   "Anchovies draped over ice-cold watermelon: the salt tricks the melon into tasting sweeter, the fish dissolves like sea air, and summer picks a fight with the ocean \u2014 and wins.";
